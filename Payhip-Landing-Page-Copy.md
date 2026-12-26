@@ -9,7 +9,7 @@ Paste each block into a Payhip section (text, image, or featured product). Buy l
 
 **Headline:** The 7-Day Interview Engine
 **Subhead:** Rewrite your resume and application process in one week so more of your applications turn into interviews.
-**Button / link:** Get the guide for $37 -> https://payhip.com/b/qoJ69
+**Button / link:** Get the guide for $7 -> https://payhip.com/b/qoJ69
 **Small text:** Instant PDF download · 23 pages · 2026-2027 Edition
 
 ## 2. THE PROBLEM (text)
@@ -53,7 +53,7 @@ About eight hours in total, split across seven short sessions:
 - You need interview coaching only
 
 ## 6. PRICE (featured product section)
-**$37**: one-time payment, instant PDF download.
+**$7**: one-time payment, instant PDF download.
 - 23-page guide with illustrations
 - 15 before/after bullet rewrites
 - 5 AI prompts and 5 outreach scripts
